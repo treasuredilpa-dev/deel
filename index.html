@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vynce | Enter the Storiverse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPVf+AIQuzQ1A26PjGs6LwYp8Hf9zP+7CFwYw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="aurora aurora-a"></div>
+    <div class="aurora aurora-b"></div>
+    <div class="sun-glow"></div>
+
+    <header class="topbar">
+      <a class="logo" href="#">
+        <span class="logo-mark">V</span>
+        <span class="logo-text">Vynce</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#discover">Discover</a>
+        <a href="#features">Features</a>
+        <a href="#storiverse">Storiverse</a>
+      </nav>
+
+      <div class="vibe-switch" role="group" aria-label="Vibe switch">
+        <button class="vibe-btn" id="vibeAsahi" type="button">
+          <i class="fa-solid fa-sun"></i>
+          Asahi
+        </button>
+        <button class="vibe-btn" id="vibeJihoon" type="button">
+          <i class="fa-solid fa-moon"></i>
+          Jihoon
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="discover">
+        <div class="hero-copy">
+          <p class="tagline">Summer 2026 Drop • Blue Wave Edition</p>
+          <h1>Enter the Storiverse.</h1>
+          <p class="hero-desc">
+            One premium space for music, movies, series, books, manga, and
+            webtoons. Vynce connects every story through mood, emotion, and
+            your vibe.
+          </p>
+          <p class="song-badge">
+            <i class="fa-solid fa-gem"></i>
+            Inspired by TREASURE energy — welcome to your <strong>MMM</strong>
+            mood.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary">Start Exploring</button>
+            <button class="btn btn-ghost">Watch Teaser</button>
+          </div>
+        </div>
+
+        <div class="hero-grid">
+          <article class="media-card music">
+            <div class="card-overlay">
+              <i class="fa-solid fa-music"></i>
+              <h3>Music Zone</h3>
+              <p>From chill ocean tones to warm MMM summer anthems.</p>
+            </div>
+          </article>
+          <article class="media-card cinema">
+            <div class="card-overlay">
+              <i class="fa-solid fa-film"></i>
+              <h3>Screen Worlds</h3>
+              <p>Movies and series matched to your mood.</p>
+            </div>
+          </article>
+          <article class="media-card books">
+            <div class="card-overlay">
+              <i class="fa-solid fa-book-open-reader"></i>
+              <h3>Book Galaxy</h3>
+              <p>Read stories without leaving the app.</p>
+            </div>
+          </article>
+          <article class="media-card manga">
+            <div class="card-overlay">
+              <i class="fa-solid fa-scroll"></i>
+              <h3>Manga Lane</h3>
+              <p>Vertical webtoons and manga all in one.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="feature-strip" id="features">
+        <article>
+          <i class="fa-solid fa-shuffle"></i>
+          <h4>Cross-Media Discovery</h4>
+          <p>Jump from songs to stories and scenes in one tap.</p>
+        </article>
+        <article>
+          <i class="fa-solid fa-bolt"></i>
+          <h4>Instant Access</h4>
+          <p>No switching apps, no broken immersion.</p>
+        </article>
+        <article>
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <h4>Personalized Feed</h4>
+          <p>Your daily blend of vibes, visuals, and pages.</p>
+        </article>
+      </section>
+
+      <section class="storiverse" id="storiverse">
+        <div class="story-copy">
+          <p class="eyebrow">Inspired by your favorite stage energy</p>
+          <h2>A premium summer moodboard for every fan.</h2>
+          <p>
+            Vynce blends the bold polish of modern streaming with the visual
+            discovery feel of social moodboards. Curated paths let users move
+            from one emotional universe to the next.
+          </p>
+          <ul class="story-points">
+            <li><span></span> Gen Z ready interface with rich visuals</li>
+            <li><span></span> Story-based recommendation engine concept</li>
+            <li><span></span> Unified account for all entertainment formats</li>
+          </ul>
+        </div>
+
+        <div class="moodboard">
+          <div class="mood-card mood-1"></div>
+          <div class="mood-card mood-2"></div>
+          <div class="mood-card mood-3"></div>
+          <div class="mood-card mood-4"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Vynce — Discover every story, all in one world.</p>
+      <button class="btn btn-primary">Get Early Access</button>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
